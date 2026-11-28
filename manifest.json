@@ -1,0 +1,9 @@
+{
+  "name": "RAKHI AI",
+  "short_name": "RAKHI AI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08091c",
+  "theme_color": "#08091c",
+  "description": "Your personal Hindi voice assistant"
+}

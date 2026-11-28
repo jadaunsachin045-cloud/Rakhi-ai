@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08091c">
+  <meta name="description" content="RAKHI AI - Your personal voice assistant">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/style.css">
+  <title>RAKHI AI</title>
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand-mark">✦</div>
+      <div>
+        <h1>RAKHI <span>AI</span></h1>
+        <p>Your Personal AI Assistant</p>
+      </div>
+      <button id="installBtn" class="install" hidden>Install</button>
+    </header>
+
+    <section class="hero">
+      <div class="orb" aria-hidden="true"><div class="orb-core">R</div></div>
+      <p class="greeting">नमस्ते दोस्त! 👋</p>
+      <p class="sub">मैं हूँ RAKHI AI। बताओ, मैं तुम्हारी क्या मदद करूँ?</p>
+    </section>
+
+    <section class="conversation" id="conversation" aria-live="polite">
+      <div class="bubble rakhi">हाय! मुझसे बात करने के लिए माइक दबाओ या नीचे अपना सवाल लिखो। 💜</div>
+    </section>
+
+    <div class="status" id="status">तैयार हूँ…</div>
+    <button id="micBtn" class="mic" aria-label="बोलना शुरू करें"><span>🎙</span></button>
+
+    <form id="chatForm" class="composer">
+      <input id="messageInput" autocomplete="off" placeholder="यहाँ लिखें…" aria-label="अपना संदेश लिखें">
+      <button type="submit">भेजें</button>
+    </form>
+
+    <div class="quick">
+      <button data-prompt="आज के दिन की योजना बनाने में मदद करो।">📅 योजना</button>
+      <button data-prompt="मुझे कुछ नया सीखने के लिए सुझाव दो।">💡 सुझाव</button>
+      <button data-prompt="मुझे एक छोटा सा मज़ेदार जोक सुनाओ।">😊 जोक</button>
+    </div>
+    <footer>⭐ RAKHI AI — हमेशा आपके साथ ❤️</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

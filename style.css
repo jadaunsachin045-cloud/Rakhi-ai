@@ -1,0 +1,29 @@
+:root { color-scheme: dark; font-family: system-ui, "Noto Sans Devanagari", sans-serif; }
+* { box-sizing: border-box; }
+body { margin:0; min-height:100vh; color:#f8f7ff; background: radial-gradient(ellipse at 50% 30%, #21104b 0, #0b0d27 42%, #050611 100%); }
+.app { width:min(100%,520px); min-height:100vh; margin:auto; padding:26px 20px 24px; display:flex; flex-direction:column; align-items:center; }
+.top { width:100%; display:flex; align-items:center; justify-content:center; gap:12px; position:relative; text-align:center; }
+.brand-mark { color:#ffd76a; font-size:26px; }
+h1 { margin:0; font-size:34px; letter-spacing:2px; line-height:1.1; background:linear-gradient(90deg,#d66cff,#4ce8ff); color:transparent; background-clip:text; }
+.top p { margin:5px 0 0; color:#c9c6e7; font-size:13px; }
+.install { position:absolute; right:0; top:0; border:1px solid #7655d9; border-radius:20px; color:white; background:#24144b; padding:8px 12px; }
+.hero { text-align:center; margin:28px 0 12px; }
+.orb { width:164px; height:164px; margin:0 auto 18px; border-radius:50%; display:grid; place-items:center; background:radial-gradient(circle,#a65cff 0 7%,#5427c5 24%,#101a55 58%,#07102a 70%); box-shadow:0 0 22px #8d42ff,0 0 60px #285bff80,inset 0 0 20px #5deaff; border:2px solid #8f76ff; animation:pulse 3s infinite ease-in-out; }
+.orb-core { width:82px; height:82px; border-radius:50%; display:grid; place-items:center; font-size:48px; font-weight:700; color:#fff; background:linear-gradient(140deg,#b35cff,#1d9cff); box-shadow:0 0 24px #7f54ff; }
+@keyframes pulse { 50% { transform:scale(1.035); box-shadow:0 0 34px #a34cff,0 0 75px #285bff99,inset 0 0 25px #5deaff; } }
+.greeting { font-size:23px; font-weight:700; margin:0 0 5px; }
+.sub { color:#c9c6e7; margin:0; line-height:1.6; }
+.conversation { width:100%; display:flex; flex-direction:column; gap:10px; margin:18px 0 10px; max-height:26vh; overflow:auto; }
+.bubble { padding:12px 15px; border:1px solid #6549b9; border-radius:18px; line-height:1.5; background:#11132cdd; overflow-wrap:anywhere; }
+.bubble.user { align-self:flex-end; border-color:#1d9bd2; background:#10233a; max-width:90%; }
+.bubble.rakhi { align-self:flex-start; max-width:95%; }
+.status { color:#c5aaff; font-size:13px; min-height:22px; margin:6px; }
+.mic { width:94px; height:94px; border-radius:50%; border:3px solid #a28aff; background:radial-gradient(circle,#7138e8,#17145c 70%); color:white; font-size:38px; box-shadow:0 0 24px #854cff, inset 0 0 14px #63cfff; cursor:pointer; }
+.mic.listening { background:radial-gradient(circle,#d34caa,#4b155e 70%); box-shadow:0 0 32px #ff56ce; }
+.composer { width:100%; display:flex; gap:8px; margin-top:20px; }
+input { min-width:0; flex:1; border:1px solid #51428d; background:#0c1028; color:white; border-radius:24px; padding:14px 16px; font-size:16px; outline:none; }
+.composer button,.quick button { color:white; border:1px solid #7656ce; background:#211747; border-radius:22px; padding:11px 16px; }
+.quick { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:15px 0 20px; }
+.quick button { font-size:13px; padding:9px 12px; }
+footer { color:#bdb3e5; font-size:13px; margin-top:auto; padding-top:14px; text-align:center; }
+@media (max-height:760px) { .hero { margin:14px 0 6px; } .orb { width:120px;height:120px; } .orb-core { width:64px;height:64px;font-size:36px; } }
